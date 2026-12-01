@@ -120,6 +120,7 @@ export function Products({ data }: { data: ProductItem[] }) {
                         src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/icon-cwL3OTiGeDu81kYXaDXZaeQ3UuoyxB.png"
                         alt="ICE CODE"
                         fill
+                        sizes="96px"
                         className="object-contain brightness-0 invert"
                       />
                     </div>

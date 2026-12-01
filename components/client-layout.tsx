@@ -13,9 +13,9 @@ function LayoutWrapper({ children }: { children: ReactNode }) {
   )
 }
 
-export function ClientLayout({ children }: { children: ReactNode }) {
+export function ClientLayout({ children, initialLanguage = "en" }: { children: ReactNode; initialLanguage?: "en" | "ar" }) {
   return (
-    <LanguageProvider>
+    <LanguageProvider initialLanguage={initialLanguage}>
       <LayoutWrapper>{children}</LayoutWrapper>
     </LanguageProvider>
   )

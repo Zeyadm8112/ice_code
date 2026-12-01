@@ -1,6 +1,6 @@
 "use client"
 
-import { createContext, useContext, useState, useEffect, ReactNode } from "react"
+import { createContext, useContext, useState, ReactNode } from "react"
 
 type Language = "en" | "ar"
 
@@ -307,19 +307,18 @@ const translations = {
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined)
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguageState] = useState<Language>("en")
-
-  useEffect(() => {
-    const saved = localStorage.getItem("language") as Language
-    if (saved && (saved === "en" || saved === "ar")) {
-      setLanguageState(saved)
-    }
-  }, [])
+/**
+ * The language is decided by the URL (English at "/", Arabic under "/ar") so crawlers and visitors get the right
+ * language in the server-rendered HTML. Switching language navigates to the other URL.
+ */
+export function LanguageProvider({ children, initialLanguage = "en" }: { children: ReactNode; initialLanguage?: Language }) {
+  const [language] = useState<Language>(initialLanguage)
 
   const setLanguage = (lang: Language) => {
-    setLanguageState(lang)
-    localStorage.setItem("language", lang)
+    if (lang === language) return
+    const path = window.location.pathname
+    const bare = path === "/ar" ? "/" : path.startsWith("/ar/") ? path.slice(3) : path
+    window.location.assign((lang === "ar" ? (bare === "/" ? "/ar" : "/ar" + bare) : bare) + window.location.hash)
   }
 
   const t = (key: string): string => {

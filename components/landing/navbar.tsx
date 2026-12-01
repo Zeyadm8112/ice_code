@@ -12,13 +12,14 @@ export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const { language, setLanguage, t, isRTL } = useLanguage()
 
+  const home = language === "ar" ? "/ar" : "/"
   const navLinks = [
-    { href: "/#services", label: t("nav.services") },
-    { href: "/#products", label: t("nav.products") },
-    { href: "/#portfolio", label: t("nav.portfolio") },
-    { href: "/#process", label: t("nav.process") },
-    { href: language === "ar" ? "/articles?lang=ar" : "/articles", label: language === "ar" ? "المقالات" : "Articles" },
-    { href: "/#contact", label: t("nav.contact") },
+    { href: `${home}#services`, label: t("nav.services") },
+    { href: `${home}#products`, label: t("nav.products") },
+    { href: `${home}#portfolio`, label: t("nav.portfolio") },
+    { href: `${home}#process`, label: t("nav.process") },
+    { href: language === "ar" ? "/ar/articles" : "/articles", label: language === "ar" ? "المقالات" : "Articles" },
+    { href: `${home}#contact`, label: t("nav.contact") },
   ]
 
   useEffect(() => {
@@ -45,7 +46,7 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
+          <Link href={home} className="flex items-center gap-3 group">
             <Image
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo%20horizontal-nl32QY5MaYLt4LoSRkqwdCvM02ag70.png"
               alt="ICE CODE"
@@ -86,7 +87,7 @@ export function Navbar() {
               asChild
               className="bg-[#1877F2] hover:bg-[#1560C4] text-white font-semibold px-6 rounded-lg transition-all hover:shadow-lg hover:shadow-[#1877F2]/25"
             >
-              <Link href="/#contact">{t("nav.getStarted")}</Link>
+              <Link href={`${home}#contact`}>{t("nav.getStarted")}</Link>
             </Button>
           </div>
 
@@ -140,7 +141,7 @@ export function Navbar() {
               asChild
               className="w-full bg-[#1877F2] hover:bg-[#1560C4] text-white font-semibold mt-4"
             >
-              <Link href="/#contact" onClick={() => setIsMobileMenuOpen(false)}>
+              <Link href={`${home}#contact`} onClick={() => setIsMobileMenuOpen(false)}>
                 {t("nav.getStarted")}
               </Link>
             </Button>

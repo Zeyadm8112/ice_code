@@ -19,26 +19,27 @@ export function Footer({ socialLinks }: { socialLinks: SocialItem[] }) {
   const [showScrollTop, setShowScrollTop] = useState(false)
   const { t, isRTL, language } = useLanguage()
 
+  const home = language === "ar" ? "/ar" : ""
   const footerLinks = {
     services: [
-      { label: t("services.mobile.title"), href: "#services" },
-      { label: t("services.web.title"), href: "#services" },
-      { label: t("services.ai.title"), href: "#services" },
-      { label: t("services.cloud.title"), href: "#services" },
-      { label: t("services.branding.title"), href: "#services" },
+      { label: t("services.mobile.title"), href: `${home}/#services` },
+      { label: t("services.web.title"), href: `${home}/#services` },
+      { label: t("services.ai.title"), href: `${home}/#services` },
+      { label: t("services.cloud.title"), href: `${home}/#services` },
+      { label: t("services.branding.title"), href: `${home}/#services` },
     ],
     company: [
-      { label: t("footer.about"), href: "#" },
-      { label: t("nav.portfolio"), href: "#portfolio" },
-      { label: t("nav.process"), href: "#process" },
-      { label: t("footer.careers"), href: "#" },
-      { label: t("footer.blog"), href: "#" },
+      { label: t("footer.about"), href: `${home}/` },
+      { label: t("nav.portfolio"), href: `${home}/#portfolio` },
+      { label: t("nav.process"), href: `${home}/#process` },
+      { label: t("footer.careers"), href: `${home}/` },
+      { label: t("footer.blog"), href: `${home}/articles` },
     ],
     support: [
-      { label: t("nav.contact"), href: "#contact" },
-      { label: "FAQ", href: "#" },
-      { label: t("footer.privacy"), href: "#" },
-      { label: t("footer.terms"), href: "#" },
+      { label: t("nav.contact"), href: `${home}/#contact` },
+      { label: "FAQ", href: `${home}/` },
+      { label: t("footer.privacy"), href: `${home}/` },
+      { label: t("footer.terms"), href: `${home}/` },
     ],
   }
 

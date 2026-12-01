@@ -87,6 +87,8 @@ export function Portfolio({ data }: { data: PortfolioItem[] }) {
                     src={project.image}
                     alt={name}
                     fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                    loading="lazy"
                     className="object-cover opacity-80 group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
@@ -123,8 +125,8 @@ export function Portfolio({ data }: { data: PortfolioItem[] }) {
                   src={selected.image}
                   alt={language === "ar" ? selected.ar_name : selected.en_name}
                   fill
+                  sizes="(min-width: 640px) 576px, 100vw"
                   className="object-cover opacity-80"
-                  unoptimized
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                 <div className={`absolute bottom-5 ${isRTL ? "right-6 text-right" : "left-6"}`}>
