@@ -1,8 +1,8 @@
-import { cookies } from "next/headers"
-import { NextResponse } from "next/server"
+// The local admin was retired: content is edited in the Project Manager (Website > Site content).
+const gone = () => Response.json({ error: "Moved to the Project Manager." }, { status: 410 })
 
-export async function POST() {
-  const cookieStore = await cookies()
-  cookieStore.delete("admin_session")
-  return NextResponse.json({ success: true })
-}
+export const GET = gone
+export const POST = gone
+export const PUT = gone
+export const PATCH = gone
+export const DELETE = gone

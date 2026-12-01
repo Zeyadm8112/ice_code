@@ -13,11 +13,12 @@ export function Navbar() {
   const { language, setLanguage, t, isRTL } = useLanguage()
 
   const navLinks = [
-    { href: "#services", label: t("nav.services") },
-    { href: "#products", label: t("nav.products") },
-    { href: "#portfolio", label: t("nav.portfolio") },
-    { href: "#process", label: t("nav.process") },
-    { href: "#contact", label: t("nav.contact") },
+    { href: "/#services", label: t("nav.services") },
+    { href: "/#products", label: t("nav.products") },
+    { href: "/#portfolio", label: t("nav.portfolio") },
+    { href: "/#process", label: t("nav.process") },
+    { href: language === "ar" ? "/articles?lang=ar" : "/articles", label: language === "ar" ? "المقالات" : "Articles" },
+    { href: "/#contact", label: t("nav.contact") },
   ]
 
   useEffect(() => {
@@ -85,7 +86,7 @@ export function Navbar() {
               asChild
               className="bg-[#1877F2] hover:bg-[#1560C4] text-white font-semibold px-6 rounded-lg transition-all hover:shadow-lg hover:shadow-[#1877F2]/25"
             >
-              <Link href="#contact">{t("nav.getStarted")}</Link>
+              <Link href="/#contact">{t("nav.getStarted")}</Link>
             </Button>
           </div>
 
@@ -139,7 +140,7 @@ export function Navbar() {
               asChild
               className="w-full bg-[#1877F2] hover:bg-[#1560C4] text-white font-semibold mt-4"
             >
-              <Link href="#contact" onClick={() => setIsMobileMenuOpen(false)}>
+              <Link href="/#contact" onClick={() => setIsMobileMenuOpen(false)}>
                 {t("nav.getStarted")}
               </Link>
             </Button>

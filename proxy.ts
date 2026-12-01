@@ -1,21 +1,9 @@
 import { NextResponse } from "next/server"
 import type { NextRequest } from "next/server"
 
+// The local /admin was retired: content is managed in the Project Manager.
 export function proxy(request: NextRequest) {
-  const { pathname } = request.nextUrl
-  const isAdminPath = pathname.startsWith("/admin")
-  const isLoginPage = pathname === "/admin/login"
-  const session = request.cookies.get("admin_session")
-
-  if (isAdminPath && !isLoginPage && !session) {
-    return NextResponse.redirect(new URL("/admin/login", request.url))
-  }
-
-  if (isLoginPage && session) {
-    return NextResponse.redirect(new URL("/admin", request.url))
-  }
-
-  return NextResponse.next()
+  return NextResponse.redirect(new URL("/", request.url))
 }
 
 export const config = {

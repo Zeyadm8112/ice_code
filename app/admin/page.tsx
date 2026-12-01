@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { getData } from "@/lib/data"
+import { getLocalData } from "@/lib/data"
 import {
   BarChart3, Layers, Package, FolderOpen, MessageSquare,
   Cpu, GitMerge, Phone, Share2, Sparkles,
@@ -21,7 +21,7 @@ const sections = [
 export default function AdminDashboard() {
   const counts = sections.map((s) => {
     try {
-      const data = getData(s.key)
+      const data = getLocalData(s.key)
       const count = Array.isArray(data) ? data.length : null
       return { ...s, count }
     } catch {

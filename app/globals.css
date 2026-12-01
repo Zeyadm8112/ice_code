@@ -380,3 +380,18 @@
   transition-property: transform, margin, padding;
   transition-duration: 0.15s;
 }
+
+/* Article body (HTML from the Project Manager editor) */
+.article-body { color: #334155; line-height: 1.9; font-size: 1.05rem; }
+.article-body h2 { font-size: 1.6rem; font-weight: 700; color: #07223F; margin: 2rem 0 .75rem; }
+.article-body h3 { font-size: 1.25rem; font-weight: 700; color: #07223F; margin: 1.5rem 0 .5rem; }
+.article-body p { margin: 0 0 1rem; }
+.article-body a { color: #1877F2; text-decoration: underline; }
+.article-body ul, .article-body ol { margin: 0 0 1rem; padding-inline-start: 1.5rem; }
+.article-body ul { list-style: disc; }
+.article-body ol { list-style: decimal; }
+.article-body img { max-width: 100%; height: auto; border-radius: 12px; margin: 1.25rem 0; }
+.article-body blockquote { border-inline-start: 4px solid #1877F2; padding-inline-start: 1rem; color: #475569; margin: 1.25rem 0; }
+.article-body table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+.article-body th, .article-body td { border: 1px solid #e2e8f0; padding: .5rem .75rem; }
+.article-body pre { background: #0f172a; color: #e2e8f0; padding: 1rem; border-radius: 10px; overflow-x: auto; }

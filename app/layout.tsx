@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Inter, Audiowide, JetBrains_Mono, Noto_Sans_Arabic } from 'next/font/google'
+import Script from 'next/script'
 import { Analytics } from '@vercel/analytics/next'
 import { ClientLayout } from '@/components/client-layout'
 import { Toaster } from '@/components/ui/sonner'
@@ -64,6 +65,13 @@ export default function RootLayout({
           {children}
         </ClientLayout>
         <Toaster />
+        {(
+          <Script
+            src={`${(process.env.NEXT_PUBLIC_PM_API || 'https://icemanagmentpo.runasp.net').replace(/\/$/, '')}/public/v1/${process.env.NEXT_PUBLIC_PM_ORG || 'ice-code'}/track.js`}
+            strategy="afterInteractive"
+            data-notice=""
+          />
+        )}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

@@ -1,4 +1,4 @@
-import { getData } from "@/lib/data"
+import { getData, getSiteSettings } from "@/lib/data"
 import { Navbar } from "@/components/landing/navbar"
 import { Hero } from "@/components/landing/hero"
 import { Stats } from "@/components/landing/stats"
@@ -11,17 +11,18 @@ import { Testimonials } from "@/components/landing/testimonials"
 import { Contact } from "@/components/landing/contact"
 import { Footer } from "@/components/landing/footer"
 
-export default function Home() {
-  const heroData = getData("hero")
-  const statsData = getData("stats")
-  const servicesData = getData("services")
-  const productsData = getData("products")
-  const portfolioData = getData("portfolio")
-  const processData = getData("process")
-  const techStackData = getData("tech-stack")
-  const testimonialsData = getData("testimonials")
-  const contactData = getData("contact")
-  const socialData = getData("social")
+export default async function Home() {
+  const heroData = await getData<any>("hero")
+  const statsData = await getData<any>("stats")
+  const servicesData = await getData<any>("services")
+  const productsData = await getData<any>("products")
+  const portfolioData = await getData<any>("portfolio")
+  const processData = await getData<any>("process")
+  const techStackData = await getData<any>("tech-stack")
+  const testimonialsData = await getData<any>("testimonials")
+  const contactData = await getData<any>("contact")
+  const socialData = await getData<any>("social")
+  const settings = await getSiteSettings()
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -55,7 +56,7 @@ export default function Home() {
       <Process data={processData} />
       <TechStack data={techStackData} />
       <Testimonials data={testimonialsData} />
-      <Contact data={contactData} />
+      <Contact data={contactData} whatsAppNumber={settings.whatsAppNumber} whatsAppMessage={settings.whatsAppMessage} />
       <Footer socialLinks={socialData} />
     </main>
     </>

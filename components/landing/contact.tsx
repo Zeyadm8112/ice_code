@@ -14,11 +14,16 @@ interface ContactData {
   ar_hours: string
 }
 
-export function Contact({ data }: { data: ContactData }) {
+const PM_API = (process.env.NEXT_PUBLIC_PM_API || "https://icemanagmentpo.runasp.net").replace(/\/$/, "")
+const PM_ORG = process.env.NEXT_PUBLIC_PM_ORG || "ice-code"
+
+export function Contact({ data, whatsAppNumber, whatsAppMessage }: { data: ContactData; whatsAppNumber?: string | null; whatsAppMessage?: string | null }) {
   const [isVisible, setIsVisible] = useState(false)
   const [formState, setFormState] = useState({ name: "", email: "", service: "", message: "" })
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSubmitted, setIsSubmitted] = useState(false)
+  const [error, setError] = useState("")
+  const [trap, setTrap] = useState("")
   const sectionRef = useRef<HTMLDivElement>(null)
   const { t, isRTL, language } = useLanguage()
 
@@ -52,12 +57,35 @@ export function Contact({ data }: { data: ContactData }) {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setIsSubmitting(true)
-    await new Promise((resolve) => setTimeout(resolve, 1500))
-    setIsSubmitting(false)
-    setIsSubmitted(true)
-    setFormState({ name: "", email: "", service: "", message: "" })
-    setTimeout(() => setIsSubmitted(false), 5000)
+    setError("")
+    try {
+      if (!PM_API) throw new Error("not configured")
+      const res = await fetch(`${PM_API}/public/v1/${PM_ORG}/inquiries`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: formState.name,
+          email: formState.email,
+          message: `${formState.service ? `[${formState.service}] ` : ""}${formState.message}`,
+          project: formState.service || null,
+          website: trap,
+          locale: language,
+        }),
+      })
+      if (!res.ok) throw new Error(String(res.status))
+      setIsSubmitted(true)
+      setFormState({ name: "", email: "", service: "", message: "" })
+      ;(window as any).pmTrack?.event("FormSubmit", "contact")
+      setTimeout(() => setIsSubmitted(false), 5000)
+    } catch {
+      setError(language === "ar" ? "تعذر الإرسال، حاول مرة أخرى." : "Could not send your message. Please try again.")
+    } finally {
+      setIsSubmitting(false)
+    }
   }
+
+  const waDigits = (whatsAppNumber || "").replace(/\D/g, "")
+  const waHref = waDigits ? `https://wa.me/${waDigits}${whatsAppMessage ? `?text=${encodeURIComponent(whatsAppMessage)}` : ""}` : ""
 
   return (
     <section id="contact" ref={sectionRef} className="py-24 bg-background" dir={isRTL ? "rtl" : "ltr"}>
@@ -116,6 +144,7 @@ export function Contact({ data }: { data: ContactData }) {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
+                  <input type="text" name="website" value={trap} onChange={(e) => setTrap(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div className="space-y-2">
                       <label htmlFor="name" className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block">
@@ -201,6 +230,18 @@ export function Contact({ data }: { data: ContactData }) {
                       </span>
                     )}
                   </Button>
+                  {error && <p className="text-sm text-red-600" role="alert">{error}</p>}
+                  {waHref && (
+                    <a
+                      href={waHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-track-source="contact-whatsapp"
+                      className="block w-full text-center border border-green-600 text-green-700 hover:bg-green-50 font-semibold py-3 rounded-xl transition-all"
+                    >
+                      {language === "ar" ? "أو تواصل عبر واتساب" : "Or chat on WhatsApp"}
+                    </a>
+                  )}
                 </form>
               )}
             </div>
