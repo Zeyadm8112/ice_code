@@ -34,7 +34,10 @@ export function Contact({ data, whatsAppNumber, whatsAppMessage }: { data: Conta
     { icon: Clock, labelKey: "contact.info.hours", value: language === "ar" ? data.ar_hours : data.en_hours },
   ]
 
+  const demoOption = language === "ar" ? "عرض توضيحي لمنتج" : "Product Demo"
+
   const services = [
+    demoOption,
     t("services.web.title"),
     t("services.mobile.title"),
     t("services.ai.title"),
@@ -42,6 +45,28 @@ export function Contact({ data, whatsAppNumber, whatsAppMessage }: { data: Conta
     t("services.cloud.title"),
     t("services.branding.title"),
   ]
+
+  useEffect(() => {
+    const onRequestDemo = (event: Event) => {
+      const productName = (event as CustomEvent<{ productName?: string }>).detail?.productName
+      if (!productName) return
+      const prefilledMessage =
+        language === "ar"
+          ? `مرحباً فريق ICE CODE، أرغب في طلب عرض توضيحي لمنتج ${productName}.`
+          : `Hi ICE CODE team, I would like to request a live demo of ${productName}.`
+      setIsSubmitted(false)
+      setFormState((prev) => ({
+        ...prev,
+        service: demoOption,
+        message: prefilledMessage,
+      }))
+      setTimeout(() => {
+        document.getElementById("name")?.focus({ preventScroll: true })
+      }, 450)
+    }
+    window.addEventListener("icecode:request-demo", onRequestDemo)
+    return () => window.removeEventListener("icecode:request-demo", onRequestDemo)
+  }, [language, demoOption])
 
   useEffect(() => {
     const observer = new IntersectionObserver(

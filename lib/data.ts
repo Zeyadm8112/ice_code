@@ -15,8 +15,12 @@ export function getLocalData<T>(section: string): T {
   return JSON.parse(readFileSync(join(dataDir, `${section}.json`), "utf-8")) as T
 }
 
-/** Content for one section: Project Manager first (cached, revalidated on publish), local file as fallback. */
+/** Content for one section: Project Manager first (cached, revalidated on publish), local file as fallback.
+ *  Products uses the local data/products.json as the source of truth so curated screenshots & galleries stay in sync. */
 export async function getData<T>(section: string): Promise<T> {
+  if (section === "products") {
+    return getLocalData<T>(section)
+  }
   if (API) {
     try {
       const res = await fetch(`${API}/public/v1/${ORG}/content/${encodeURIComponent(section)}`, {

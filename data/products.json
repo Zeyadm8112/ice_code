@@ -1,76 +1,351 @@
 [
   {
-    "id": "1",
-    "icon": "Layers",
+    "id": "icepos",
+    "slug": "icepos",
+    "icon": "ShoppingCart",
     "featured": true,
-    "en_name": "ICE Suite",
-    "ar_name": "ICE Suite",
-    "en_badge": "End-to-End Services",
-    "ar_badge": "خدمات رقمية متكاملة من البداية إلى النهاية",
-    "en_description": "We take your business from idea to full digital reality—crafting your brand identity, building your technical foundation, and delivering custom software solutions that power both your internal and external operations.",
-    "ar_description": "نأخذ عملك من الفكرة إلى واقع رقمي متكامل—بدءًا من بناء الهوية التجارية، وتجهيز البنية التقنية، وصولًا إلى تطوير حلول برمجية مخصصة تدعم عملياتك الداخلية والخارجية.",
+    "accent": "#0F766E",
+    "platforms": ["Web", "Desktop", "Mobile"],
+    "en_name": "IcePos",
+    "ar_name": "IcePos",
+    "en_tagline": "Complete retail POS, inventory & financial control",
+    "ar_tagline": "نظام متكامل لنقاط البيع والمخزون والتقارير المالية",
+    "en_badge": "Flagship · Retail POS & Inventory",
+    "ar_badge": "المنتج الرئيسي · نقاط بيع ومخزون",
+    "en_description": "A modern bilingual retail POS and business management system engineered for speed and financial clarity—combining fast cashier checkout, real-time inventory alerts, customer credit tracking, and profit-and-loss reporting on desktop and mobile.",
+    "ar_description": "نظام حديث ثنائي اللغة لنقاط البيع وإدارة المتاجر، يجمع بين سرعة شاشة الكاشير، ومتابعة المخزون وتنبيهات النواقص، وإدارة ديون العملاء والبيع الآجل، والتقارير المالية وقائمة الأرباح على الكمبيوتر والموبايل.",
+    "en_details": "Built for retail stores, auto-parts shops, and multi-cashier businesses. IcePos unifies sales, purchases, expenses, treasury shifts, barcode printing, and role-based permissions inside a clean Arabic & English interface.",
+    "ar_details": "مصمم لمتاجر التجزئة ومحلات قطع الغيار والأنشطة متعددة الكاشير. يوحّد IcePos المبيعات والمشتريات والمصروفات والخزينة والورديات وطباعة الباركود وصلاحيات المستخدمين في واجهة عربية وإنجليزية سلسة.",
     "en_features": [
-      "Digital presence & brand identity for your business",
-      "Software systems to manage your internal operations",
-      "Software solutions to manage your customers and sales",
-      "End-to-end digital transformation for modern businesses"
+      "Real-time sales, revenue & net-profit analytics dashboard",
+      "Fast POS checkout supporting cash, card, split & credit sales",
+      "Smart inventory levels with low-stock alerts & barcode labels",
+      "Full financial reports, P&L statements & one-click Excel export",
+      "Customer balances, supplier purchases & role-based permissions"
     ],
     "ar_features": [
-      "بناء الحضور الرقمي وهوية العلامة التجارية لعملك",
-      "أنظمة برمجية لإدارة عملياتك الداخلية",
-      "حلول برمجية لإدارة عملائك ومبيعاتك",
-      "تحول رقمي شامل من البداية إلى النهاية لعملك"
+      "لوحة تحكم فورية لمتابعة المبيعات والإيرادات وصافي الربح",
+      "شاشة كاشير سريعة تدعم النقدي والبطاقة والدفع المقسم والآجل",
+      "إدارة ذكية للمخزون مع تنبيهات الحد الأدنى وملصقات الباركود",
+      "تقارير مالية شاملة وقائمة أرباح مع تصدير مباشر إلى Excel",
+      "متابعة حسابات العملاء والموردين وصلاحيات المستخدمين والورديات"
     ],
-    "en_details": "",
-    "ar_details": "",
+    "cover_desktop": "/images/products/icepos/dashboard-desktop.png",
+    "cover_mobile": "/images/products/icepos/dashboard-mobile.png",
+    "screenshots": [
+      {
+        "src": "/images/products/icepos/dashboard-desktop.png",
+        "en_label": "Executive Dashboard",
+        "ar_label": "لوحة التحكم الرئيسية",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icepos/sales-desktop.png",
+        "en_label": "Sales & Invoices",
+        "ar_label": "إدارة المبيعات والفواتير",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icepos/inventory-desktop.png",
+        "en_label": "Inventory & Stock Alerts",
+        "ar_label": "إدارة المخزون والتنبيهات",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icepos/reports-desktop.png",
+        "en_label": "Financial Reports & P&L",
+        "ar_label": "التقارير المالية وقائمة الأرباح",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icepos/customers-desktop.png",
+        "en_label": "Customers & Credit",
+        "ar_label": "العملاء والبيع الآجل",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icepos/dashboard-mobile.png",
+        "en_label": "Mobile Dashboard",
+        "ar_label": "لوحة التحكم (موبايل)",
+        "device": "mobile"
+      },
+      {
+        "src": "/images/products/icepos/sales-mobile.png",
+        "en_label": "Mobile Sales",
+        "ar_label": "المبيعات (موبايل)",
+        "device": "mobile"
+      },
+      {
+        "src": "/images/products/icepos/inventory-mobile.png",
+        "en_label": "Mobile Inventory",
+        "ar_label": "المخزون (موبايل)",
+        "device": "mobile"
+      },
+      {
+        "src": "/images/products/icepos/reports-mobile.png",
+        "en_label": "Mobile Reports",
+        "ar_label": "التقارير (موبايل)",
+        "device": "mobile"
+      }
+    ],
     "video_url": ""
   },
   {
-    "id": "2",
-    "icon": "Truck",
+    "id": "smartcare",
+    "slug": "smartcare",
+    "icon": "Stethoscope",
     "featured": false,
-    "en_name": "ICE Delivery",
-    "ar_name": "ICE Delivery",
-    "en_badge": "Mobile",
-    "ar_badge": "موبايل",
-    "en_description": "A full-featured last-mile delivery management system with live tracking, driver app, and merchant portal.",
-    "ar_description": "نظام إدارة توصيل متكامل مع تتبع مباشر وتطبيق للسائقين وبوابة للتجار.",
+    "accent": "#1877F2",
+    "platforms": ["Web", "Mobile", "SaaS"],
+    "en_name": "SmartCare",
+    "ar_name": "سمارت كير (SmartCare)",
+    "en_tagline": "Multi-tenant clinic management & booking SaaS",
+    "ar_tagline": "منصة سحابية متكاملة لإدارة وحجوزات العيادات",
+    "en_badge": "Clinic SaaS Platform",
+    "ar_badge": "منصة SaaS للعيادات",
+    "en_description": "A ready-to-launch clinic operations platform uniting online bookings, branches, doctors, deposits, and payments in one place—complete with each clinic's own custom-domain booking website ready in a single day.",
+    "ar_description": "منصة إدارة العيادات: حجوزات، موظفون، فروع، ومدفوعات في مكان واحد. موقع حجز بنطاقك الخاص ولوحة تحكم للفروع والموظفين والعربون والتقارير—جاهزة في يوم واحد بدون استضافة أو مبرمج.",
+    "en_details": "Architected as an isolated multi-tenant SaaS platform with built-in subscription plans, clinic onboarding, automated billing tracking, lead inbox, and full audit logging.",
+    "ar_details": "مبنية كبنية سحابية معزولة البيانات لكل عيادة، مع إدارة الباقات والاشتراكات والمدفوعات وتنبيهات الانتهاء وسجل مراجعة كامل للعمليات.",
     "en_features": [
-      "Live GPS tracking",
-      "Driver & merchant apps",
-      "Automated dispatching"
+      "Custom-domain booking website launched in one day",
+      "Multi-branch schedules, doctors, deposits & loyalty tracking",
+      "Isolated tenant data with subscription plans & billing",
+      "Real-time attendance, daily bookings & revenue analytics"
     ],
     "ar_features": [
-      "تتبع GPS مباشر",
-      "تطبيقات للسائقين والتجار",
-      "توزيع آلي"
+      "موقع حجز بنطاقك الخاص جاهز للعمل في يوم واحد",
+      "إدارة الفروع والموظفين والعربون ونقاط الولاء والتقييمات",
+      "بيانات معزولة لكل عيادة مع إدارة الباقات والاشتراكات",
+      "إحصائيات فورية للإيرادات ونسبة الحضور وحجوزات اليوم"
     ],
-    "en_details": "",
-    "ar_details": "",
+    "cover_desktop": "/images/products/smartcare/landing-desktop.png",
+    "cover_mobile": "/images/products/smartcare/landing-mobile.png",
+    "screenshots": [
+      {
+        "src": "/images/products/smartcare/landing-desktop.png",
+        "en_label": "Clinic Booking & Schedule View",
+        "ar_label": "صفحة المنصة وجدول الحجوزات",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/smartcare/dashboard-desktop.png",
+        "en_label": "Platform Overview & MRR",
+        "ar_label": "لوحة متابعة المنصة والإيرادات",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/smartcare/clinics-desktop.png",
+        "en_label": "Multi-Clinic Management",
+        "ar_label": "إدارة العيادات المشتركة",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/smartcare/plans-desktop.png",
+        "en_label": "Subscription Plans",
+        "ar_label": "باقات الاشتراك",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/smartcare/payments-desktop.png",
+        "en_label": "Payments & Billing",
+        "ar_label": "المدفوعات والفوترة",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/smartcare/landing-mobile.png",
+        "en_label": "Mobile Booking Experience",
+        "ar_label": "تجربة الحجز (موبايل)",
+        "device": "mobile"
+      },
+      {
+        "src": "/images/products/smartcare/dashboard-mobile.png",
+        "en_label": "Mobile Overview",
+        "ar_label": "ملخص المنصة (موبايل)",
+        "device": "mobile"
+      },
+      {
+        "src": "/images/products/smartcare/clinics-mobile.png",
+        "en_label": "Mobile Clinics List",
+        "ar_label": "قائمة العيادات (موبايل)",
+        "device": "mobile"
+      }
+    ],
     "video_url": ""
   },
   {
-    "id": "3",
-    "icon": "Bot",
+    "id": "icecafe",
+    "slug": "icecafe",
+    "icon": "Coffee",
     "featured": false,
-    "en_name": "ICE Assistant",
-    "ar_name": "ICE Assistant",
-    "en_badge": "AI Powered",
-    "ar_badge": "مدعوم بالذكاء الاصطناعي",
-    "en_description": "An Arabic-first AI assistant for businesses — customer support automation, lead qualification, and smart scheduling.",
-    "ar_description": "مساعد ذكاء اصطناعي بالعربية للأعمال — أتمتة دعم العملاء وتأهيل العملاء المحتملين والجدولة الذكية.",
+    "accent": "#92400E",
+    "platforms": ["Desktop", "Web", "Mobile"],
+    "en_name": "Icecafe",
+    "ar_name": "Icecafe",
+    "en_tagline": "High-speed touch POS & operations suite for cafes",
+    "ar_tagline": "نظام نقاط بيع وإدارة متكامل للمقاهي والكافيهات",
+    "en_badge": "Cafe & Hospitality POS",
+    "ar_badge": "نقاط بيع للمقاهي والكافيهات",
+    "en_description": "A dedicated coffee shop and hospitality POS built for peak hours—featuring touch-first ordering, weighted items, held orders, table management, recipe-based stock deduction, and a web SuperAdmin panel.",
+    "ar_description": "نظام نقاط بيع مخصص للمقاهي والكافيهات يعمل بكفاءة في أوقات الذروة—يدعم الطلب السريع، والبيع بالوزن، والطلبات المعلقة، وإدارة الطاولات، وخصم المخزون بالوصفات، مع لوحة إدارة عبر الويب.",
+    "en_details": "Combines a rock-solid Windows desktop cashier & admin suite with a responsive web control panel for managing feature toggles, thermal printers, users, and database configuration.",
+    "ar_details": "يجمع بين تطبيق سطح مكتب فائق الاستقرار للكاشير والإدارة ولوحة تحكم سحابية متجاوبة لإدارة الميزات والطابعات الحرارية والمستخدمين وإعدادات قاعدة البيانات.",
     "en_features": [
-      "Arabic NLP engine",
-      "Omnichannel support",
-      "CRM integration"
+      "Touch-ready POS with categories, weighted items & held orders",
+      "Table management, kitchen notes & instant thermal receipt printing",
+      "Recipe & ingredient inventory tracking with shift summaries",
+      "Web SuperAdmin panel for feature flags, users & printer setup"
     ],
     "ar_features": [
-      "محرك NLP عربي",
-      "دعم متعدد القنوات",
-      "تكامل مع CRM"
+      "شاشة كاشير باللمس تدعم التصنيفات والبيع بالوزن والطلبات المعلقة",
+      "إدارة الطاولات وملاحظات المطبخ وإعادة طباعة الفواتير فوراً",
+      "إدارة الوصفات والمخزون وحضور الموظفين وملخص الورديات اليومي",
+      "لوحة مسؤول أعلى عبر الويب للتحكم في الميزات والطابعات والمستخدمين"
     ],
-    "en_details": "",
-    "ar_details": "",
+    "cover_desktop": "/images/products/icecafe/pos-desktop.png",
+    "cover_mobile": "/images/products/icecafe/superadmin-mobile.png",
+    "screenshots": [
+      {
+        "src": "/images/products/icecafe/pos-desktop.png",
+        "en_label": "Cafe POS Cashier Screen",
+        "ar_label": "شاشة نقطة البيع للكاشير",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icecafe/admin-desktop.png",
+        "en_label": "Operations & Inventory Hub",
+        "ar_label": "لوحة العمليات والمخزون والتقارير",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icecafe/superadmin-desktop.png",
+        "en_label": "Web SuperAdmin Dashboard",
+        "ar_label": "لوحة المسؤول الأعلى (ويب)",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icecafe/features-desktop.png",
+        "en_label": "Feature Settings",
+        "ar_label": "إعدادات الميزات",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icecafe/print-desktop.png",
+        "en_label": "Receipt & Printer Configuration",
+        "ar_label": "إعدادات الطباعة والفواتير",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icecafe/superadmin-mobile.png",
+        "en_label": "Mobile SuperAdmin",
+        "ar_label": "لوحة المسؤول الأعلى (موبايل)",
+        "device": "mobile"
+      },
+      {
+        "src": "/images/products/icecafe/features-mobile.png",
+        "en_label": "Mobile Feature Toggles",
+        "ar_label": "إعدادات الميزات (موبايل)",
+        "device": "mobile"
+      }
+    ],
+    "video_url": ""
+  },
+  {
+    "id": "ice-pharmacy",
+    "slug": "ice-pharmacy",
+    "icon": "Pill",
+    "featured": false,
+    "accent": "#881337",
+    "platforms": ["Desktop"],
+    "en_name": "Ice Pharmacy",
+    "ar_name": "Ice Pharmacy",
+    "en_tagline": "Fast, dependable desktop POS crafted for pharmacies",
+    "ar_tagline": "نظام نقاط بيع سريع وموثوق لإدارة الصيدليات",
+    "en_badge": "Pharmacy POS",
+    "ar_badge": "نظام إدارة الصيدليات",
+    "en_description": "A streamlined pharmacy POS system designed for rapid barcode checkout, instant medication lookup, real-time stock visibility, discounts, and multi-role staff control.",
+    "ar_description": "نظام نقاط بيع مخصص للصيدليات مصمم لسرعة البيع بالباركود، والبحث الفوري بالأصناف والأسماء، ومتابعة الكميات والخصومات، مع إدارة كاملة لصلاحيات الصيادلة والكاشير.",
+    "en_details": "Runs offline-first on Windows desktops with a clean Arabic interface tailored for daily pharmacy workflows, ensuring zero downtime at the counter.",
+    "ar_details": "يعمل بكفاءة عالية على أجهزة الكمبيوتر بواجهة عربية واضحة ومصممة لسير العمل اليومي داخل الصيدلية لضمان سرعة خدمة المرضى دون توقف.",
+    "en_features": [
+      "Instant search by barcode, medication name, or category",
+      "Fast checkout with automatic change calculation & discounts",
+      "Real-time stock quantities visible right at the POS counter",
+      "Role-based accounts for Admins, Managers, and Pharmacists"
+    ],
+    "ar_features": [
+      "بحث فوري بالباركود أو اسم الدواء أو التصنيف",
+      "إتمام سريع للعمليات مع حساب الخصم والباقي تلقائياً",
+      "عرض فوري للكميات المتوفرة في المخزون أثناء البيع",
+      "حسابات وصلاحيات مخصصة للمديرين والمشرفين والكاشير"
+    ],
+    "cover_desktop": "/images/products/ice-pharmacy/pos-desktop.png",
+    "screenshots": [
+      {
+        "src": "/images/products/ice-pharmacy/pos-desktop.png",
+        "en_label": "Pharmacy POS Checkout",
+        "ar_label": "شاشة البيع والكاشير",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/ice-pharmacy/login-desktop.png",
+        "en_label": "Branded Login Screen",
+        "ar_label": "شاشة تسجيل الدخول",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/ice-pharmacy/users-desktop.png",
+        "en_label": "Staff & User Management",
+        "ar_label": "إدارة المستخدمين",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/ice-pharmacy/roles-desktop.png",
+        "en_label": "Role-Based Account Creation",
+        "ar_label": "إنشاء الحسابات والصلاحيات",
+        "device": "desktop"
+      }
+    ],
+    "video_url": ""
+  },
+  {
+    "id": "molaglora",
+    "slug": "molaglora",
+    "icon": "Sparkles",
+    "featured": false,
+    "accent": "#14532D",
+    "platforms": ["Android", "iOS", "Web"],
+    "en_name": "Molaglora",
+    "ar_name": "مولا جلورا (Molaglora)",
+    "en_tagline": "Luxury mobile app for holistic beauty & wellness",
+    "ar_tagline": "تطبيقك الكامل للجمال والعناية في مكان واحد",
+    "en_badge": "Beauty & Wellness Mobile App",
+    "ar_badge": "تطبيق الجمال والعناية",
+    "en_description": "A refined mobile booking and wellness experience designed for beauty clinics and luxury self-care centers—bringing personalized care plans, seamless service booking, and client engagement into one elegant app.",
+    "ar_description": "تجربة موبايل راقية مصممة لمراكز التجميل والعناية المتكاملة—تجمع بين حجز الجلسات بسهولة، وخطط العناية الشخصية، والتواصل المستمر مع العملاء في تطبيق واحد أنيق.",
+    "en_details": "Built with cross-platform mobile architecture and paired with a dedicated clinic operations backend for managing specialists, appointments, offers, and client loyalty.",
+    "ar_details": "مبني بتقنيات تطبيقات الموبايل الحديثة ومتصل بلوحة إدارة متكاملة للعيادات والمراكز لإدارة المتخصصين والمواعيد والعروض وولاء العملاء.",
+    "en_features": [
+      "Elegant Arabic & English mobile experience for beauty clients",
+      "Personalized wellness journeys & effortless session booking",
+      "Real-time specialist availability, reminders & visit history",
+      "Seamless sync with clinic management & loyalty dashboard"
+    ],
+    "ar_features": [
+      "واجهة موبايل أنيقة بالعربية والإنجليزية لتجربة عملاء مميزة",
+      "خطط عناية شخصية وحجز فوري للجلسات والخدمات التجميلية",
+      "متابعة مواعيد المتخصصين والتنبيهات وسجل الزيارات",
+      "تكامل كامل مع لوحة إدارة المركز وبرامج الولاء"
+    ],
+    "cover_desktop": "/images/products/molaglora/showcase.png",
+    "screenshots": [
+      {
+        "src": "/images/products/molaglora/showcase.png",
+        "en_label": "Molaglora Mobile App Showcase",
+        "ar_label": "استعراض تطبيق مولا جلورا",
+        "device": "desktop"
+      }
+    ],
     "video_url": ""
   }
 ]
