@@ -15,6 +15,7 @@ import {
   Coffee,
   Pill,
   Sparkles,
+  Bus,
   Monitor,
   Smartphone,
   Images,
@@ -35,6 +36,7 @@ const iconMap: Record<string, LucideIcon> = {
   Coffee,
   Pill,
   Sparkles,
+  Bus,
 }
 
 export interface ProductScreenshot {

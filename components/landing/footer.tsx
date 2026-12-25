@@ -30,9 +30,9 @@ export function Footer({ socialLinks }: { socialLinks: SocialItem[] }) {
     ],
     company: [
       { label: t("footer.about"), href: `${home}/` },
-      { label: t("nav.portfolio"), href: `${home}/#portfolio` },
+      { label: t("nav.products"), href: `${home}/#products` },
+      { label: t("nav.clients"), href: `${home}/#clients` },
       { label: t("nav.process"), href: `${home}/#process` },
-      { label: t("footer.careers"), href: `${home}/` },
       { label: t("footer.blog"), href: `${home}/articles` },
     ],
     support: [

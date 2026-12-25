@@ -16,6 +16,7 @@ const translations = {
     // Navbar
     "nav.services": "Services",
     "nav.products": "Products",
+    "nav.clients": "Clients",
     "nav.portfolio": "Portfolio",
     "nav.process": "Process",
     "nav.contact": "Contact",
@@ -84,6 +85,10 @@ const translations = {
     "products.assistant.feature2": "Omnichannel support",
     "products.assistant.feature3": "CRM integration",
     
+    "clients.badge": "Our Clients",
+    "clients.title": "Trusted by Growing Businesses",
+    "clients.description": "Real businesses running their daily operations on ICE CODE software.",
+
     // Portfolio
     "portfolio.badge": "Our Work",
     "portfolio.title": "Projects We're Proud Of",
@@ -166,6 +171,7 @@ const translations = {
     // Navbar
     "nav.services": "الخدمات",
     "nav.products": "المنتجات",
+    "nav.clients": "عملاؤنا",
     "nav.portfolio": "أعمالنا",
     "nav.process": "منهجيتنا",
     "nav.contact": "تواصل معنا",
@@ -235,6 +241,10 @@ const translations = {
     "products.assistant.feature2": "دعم متعدد القنوات",
     "products.assistant.feature3": "تكامل مع CRM",
     
+    "clients.badge": "عملاؤنا",
+    "clients.title": "شركاء النجاح الذين يثقون بنا",
+    "clients.description": "أنشطة تجارية حقيقية تدير عملياتها اليومية باستخدام أنظمة ICE CODE.",
+
     // Portfolio
     "portfolio.badge": "أعمالنا",
     "portfolio.title": "مشاريع نفتخر بها",

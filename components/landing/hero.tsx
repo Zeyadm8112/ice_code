@@ -108,7 +108,7 @@ export function Hero({ data }: { data: HeroData }) {
                 size="lg"
                 className="border-[#07223F]/20 text-[#07223F] hover:bg-[#07223F] hover:text-white font-semibold px-8 rounded-xl transition-all"
               >
-                <Link href="#portfolio">{l === "ar" ? data.ar_cta2 : data.en_cta2}</Link>
+                <Link href="#products">{l === "ar" ? data.ar_cta2 : data.en_cta2}</Link>
               </Button>
             </div>
           </div>

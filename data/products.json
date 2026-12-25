@@ -309,40 +309,70 @@
     "video_url": ""
   },
   {
-    "id": "molaglora",
-    "slug": "molaglora",
-    "icon": "Sparkles",
+    "id": "icetravel",
+    "slug": "icetravel",
+    "icon": "Bus",
     "featured": false,
-    "accent": "#14532D",
-    "platforms": ["Android", "iOS", "Web"],
-    "en_name": "Molaglora",
-    "ar_name": "مولا جلورا (Molaglora)",
-    "en_tagline": "Luxury mobile app for holistic beauty & wellness",
-    "ar_tagline": "تطبيقك الكامل للجمال والعناية في مكان واحد",
-    "en_badge": "Beauty & Wellness Mobile App",
-    "ar_badge": "تطبيق الجمال والعناية",
-    "en_description": "A refined mobile booking and wellness experience designed for beauty clinics and luxury self-care centers—bringing personalized care plans, seamless service booking, and client engagement into one elegant app.",
-    "ar_description": "تجربة موبايل راقية مصممة لمراكز التجميل والعناية المتكاملة—تجمع بين حجز الجلسات بسهولة، وخطط العناية الشخصية، والتواصل المستمر مع العملاء في تطبيق واحد أنيق.",
-    "en_details": "Built with cross-platform mobile architecture and paired with a dedicated clinic operations backend for managing specialists, appointments, offers, and client loyalty.",
-    "ar_details": "مبني بتقنيات تطبيقات الموبايل الحديثة ومتصل بلوحة إدارة متكاملة للعيادات والمراكز لإدارة المتخصصين والمواعيد والعروض وولاء العملاء.",
+    "accent": "#1877F2",
+    "platforms": ["Web", "Mobile", "SaaS"],
+    "en_name": "IceTravel",
+    "ar_name": "آيس ترافل (IceTravel)",
+    "en_tagline": "Corporate & institutional fleet and trip management platform",
+    "ar_tagline": "منصة متكاملة لإدارة النقل المؤسسي والرحلات والأسطول",
+    "en_badge": "Fleet & Transport SaaS",
+    "ar_badge": "منصة إدارة النقل المؤسسي",
+    "en_description": "An all-in-one institutional transportation platform built for universities, schools, and enterprises—managing live GPS trips, fleet readiness, contractors, rider attendance, incidents, and payments from a single dashboard.",
+    "ar_description": "منصة آيس ترافل تُدير رحلات النقل والمركبات والمتعهدين والركّاب في مؤسستك من لوحة تحكم واحدة—مع تتبع مباشر للرحلات على الخريطة، ومتابعة الحوادث والتنبيهات، وأداء المتعهدين ومدفوعات الركاب بدقة وهدوء.",
+    "en_details": "Supports dual role views for organization owners and transport contractors, SLA performance tracking, compliance & document expiry alerts, route building, and real-time OpenStreetMap/Leaflet tracking.",
+    "ar_details": "تدعم صلاحيات مالك المؤسسة ومدير المتعهد، ومتابعة التزام المتعهدين (SLA)، وتنبيهات انتهاء التراخيص والوثائق، وبناء المسارات، والتتبع اللحظي للمركبات والركاب.",
     "en_features": [
-      "Elegant Arabic & English mobile experience for beauty clients",
-      "Personalized wellness journeys & effortless session booking",
-      "Real-time specialist availability, reminders & visit history",
-      "Seamless sync with clinic management & loyalty dashboard"
+      "Live GPS trip map with instant incident alerts & dispatch",
+      "Fleet readiness dashboard, maintenance & vehicle tracking",
+      "Contractor SLA monitoring, compliance & document alerts",
+      "Rider attendance, subscriptions & automated payment tracking"
     ],
     "ar_features": [
-      "واجهة موبايل أنيقة بالعربية والإنجليزية لتجربة عملاء مميزة",
-      "خطط عناية شخصية وحجز فوري للجلسات والخدمات التجميلية",
-      "متابعة مواعيد المتخصصين والتنبيهات وسجل الزيارات",
-      "تكامل كامل مع لوحة إدارة المركز وبرامج الولاء"
+      "خريطة تتبع حي للرحلات مع تنبيهات الحوادث والإسناد الفوري",
+      "لوحة جاهزية الأسطول ومتابعة الصيانة وحالة المركبات",
+      "قياس أداء المتعهدين (SLA) وتنبيهات انتهاء التراخيص والوثائق",
+      "متابعة نسبة حضور الركاب والاشتراكات ومدفوعات النقل"
     ],
-    "cover_desktop": "/images/products/molaglora/showcase.png",
+    "cover_desktop": "/images/products/icetravel/02-dashboard-desktop.png",
     "screenshots": [
       {
-        "src": "/images/products/molaglora/showcase.png",
-        "en_label": "Molaglora Mobile App Showcase",
-        "ar_label": "استعراض تطبيق مولا جلورا",
+        "src": "/images/products/icetravel/02-dashboard-desktop.png",
+        "en_label": "Fleet Operations Dashboard",
+        "ar_label": "لوحة عمليات الأسطول والرحلات",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icetravel/03-trips-live-desktop.png",
+        "en_label": "Live GPS Tracking & Incident Alerts",
+        "ar_label": "التتبع المباشر وتنبيهات الحوادث",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icetravel/01-landing-desktop.png",
+        "en_label": "IceTravel Platform Overview",
+        "ar_label": "واجهة منصة آيس ترافل",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icetravel/04-trips-desktop.png",
+        "en_label": "Trips Schedule & Routes",
+        "ar_label": "جدول الرحلات والمسارات",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icetravel/05-vehicles-desktop.png",
+        "en_label": "Vehicles & Fleet Readiness",
+        "ar_label": "إدارة المركبات وجاهزية الأسطول",
+        "device": "desktop"
+      },
+      {
+        "src": "/images/products/icetravel/06-contractors-desktop.png",
+        "en_label": "Contractors & SLA Tracking",
+        "ar_label": "المتعهدون ومتابعة الالتزام",
         "device": "desktop"
       }
     ],

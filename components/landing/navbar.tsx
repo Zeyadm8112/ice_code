@@ -16,7 +16,7 @@ export function Navbar() {
   const navLinks = [
     { href: `${home}#services`, label: t("nav.services") },
     { href: `${home}#products`, label: t("nav.products") },
-    { href: `${home}#portfolio`, label: t("nav.portfolio") },
+    { href: `${home}#clients`, label: t("nav.clients") },
     { href: `${home}#process`, label: t("nav.process") },
     { href: language === "ar" ? "/ar/articles" : "/articles", label: language === "ar" ? "المقالات" : "Articles" },
     { href: `${home}#contact`, label: t("nav.contact") },
